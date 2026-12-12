@@ -21,6 +21,6 @@ public class ChatController {
 
     @PostMapping
     public ChatResponse chat(@Valid @RequestBody ChatRequest request) {
-        return agentService.chat(request.message());
+        return agentService.chat(request.sessionId(), request.message());
     }
 }
