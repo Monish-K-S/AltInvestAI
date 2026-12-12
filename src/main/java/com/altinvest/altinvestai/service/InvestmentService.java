@@ -80,6 +80,7 @@ public class InvestmentService {
         if (lowerExit.contains("subject to buyer availability")) {
             notes.add("Resale after the lock-in depends on buyer availability.");
         }
+        notes.add("Only the stated exit terms are known; no further process details are available.");
 
         return new ExitConditions(
                 opportunity.getId(),

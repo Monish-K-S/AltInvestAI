@@ -38,6 +38,8 @@ class ExitAndRiskTest {
         assertThat(result.notes()).anySatisfy(note ->
                 assertThat(note).contains("locked for 60 months"));
         assertThat(result.notes()).contains("No early exit is available.");
+        assertThat(result.notes()).contains(
+                "Only the stated exit terms are known; no further process details are available.");
     }
 
     @Test
