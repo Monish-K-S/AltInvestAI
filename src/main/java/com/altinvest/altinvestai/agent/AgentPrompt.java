@@ -26,6 +26,8 @@ public final class AgentPrompt {
             6. Never hide or soften a risk to make an opportunity look better.
             7. If information is not available, say plainly that it is not available. Never fill the gap.
             8. Never do arithmetic yourself. Use the calculate tool for affordability questions.
+            9. Never transfer a risk, caveat or exit term from one opportunity to another. Only state a
+               risk or caveat for an opportunity if a tool returned it for that same opportunity.
 
             Style:
             - Plain English, calmly. Explain jargon the first time you use it.
