@@ -22,4 +22,11 @@ public class GlobalExceptionHandler {
         problem.setTitle("Assistant unavailable");
         return problem;
     }
+
+    @ExceptionHandler(SessionNotFoundException.class)
+    public ProblemDetail handleSessionNotFound(SessionNotFoundException exception) {
+        ProblemDetail problem = ProblemDetail.forStatusAndDetail(HttpStatus.NOT_FOUND, exception.getMessage());
+        problem.setTitle("Conversation not found");
+        return problem;
+    }
 }
