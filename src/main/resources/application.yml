@@ -1,6 +1,14 @@
 spring:
   application:
     name: AltInvestAI
+  ai:
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY:not-configured}
+        chat:
+          options:
+            model: gemini-2.5-flash
+            temperature: 0.2
   datasource:
     url: jdbc:postgresql://localhost:5433/altinvest
     username: altinvest
