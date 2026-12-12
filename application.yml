@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: AltInvestAI
+  datasource:
+    url: jdbc:postgresql://localhost:5433/altinvest
+    username: altinvest
+    password: altinvest
+  jpa:
+    hibernate:
+      ddl-auto: validate      # switch to update until entities stabilise
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  docker:
+    compose:
+      lifecycle-management: start-and-stop
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
