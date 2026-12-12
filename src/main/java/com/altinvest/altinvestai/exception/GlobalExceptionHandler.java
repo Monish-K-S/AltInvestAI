@@ -14,4 +14,12 @@ public class GlobalExceptionHandler {
         problem.setTitle("Opportunity not found");
         return problem;
     }
+
+    @ExceptionHandler(AgentUnavailableException.class)
+    public ProblemDetail handleAgentUnavailable(AgentUnavailableException exception) {
+        ProblemDetail problem = ProblemDetail.forStatusAndDetail(
+                HttpStatus.SERVICE_UNAVAILABLE, exception.getMessage());
+        problem.setTitle("Assistant unavailable");
+        return problem;
+    }
 }
